@@ -1,7 +1,7 @@
+# **Mosaic AR — мозаичное шифрование видео и расшифровка в реальном времени.**
+
 <img width="202" height="350" alt="image" src="https://github.com/user-attachments/assets/2d3ef908-8c10-46c9-b0a6-fe4f3fc5bb98" />
 
-
-**Mosaic AR — мозаичное шифрование видео и расшифровка в реальном времени.**
 
 **Запуск:**  
 python mosaic_ar.py
